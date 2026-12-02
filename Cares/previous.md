@@ -28,6 +28,12 @@ title: "Former SIGPLAN CARES Committee Members"
    <td><img src="http://sigplan.org/images/cares-photos/mckinley.png" alt="Kathryn McKinley"  width="156"><br><a href="https://www.cs.utexas.edu/users/mckinley/">Kathryn McKinley</a> (she/her)</td>
    <td><a href="mailto:mckinley@cs.utexas.edu">mckinley@cs.utexas.edu</a>, Google, Nov 2019-Dec 2023 (founder co-chair 2019-2021) </td>
   </tr> 
+
+<tr>
+   <td><img src="http://sigplan.org/images/cares-photos/silva.jpeg" alt="Alexandra Silva"  width="156"><br><a href="https://www.alexandrasilva.org/#/main.html">Alexandra Silva</a> (she/her)</td>
+   <td><a href="mailto:alexandra.silva@cornell.edu">alexandra.silva@cornell.edu</a>, Cornell University, Jan 2020-Dec 2026 (co-chair 2022-2025) </td>
+</tr>
+
  <tr>
    <td><img src="http://sigplan.org/images/cares-photos/strout.png" alt="Michelle Strout"  width="156"><br><a href="http://cgi.cs.arizona.edu/~mstrout/">Michelle Strout</a> (she/her)</td>
    <td><a href="mailto:michelle.strout@hpe.com">michelle.strout@hpe.com</a>, HPE and University of Arizona, Jan 2020-Jun 2025 (co-chair 2021-2024)</td>
