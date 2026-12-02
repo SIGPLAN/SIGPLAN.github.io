@@ -80,17 +80,33 @@ CARES committee members may also attend other workshops and conferences sponsore
     <th><b>CARES member attendees</b></th>
  </tr>
     <tr>
+    <td><a href="https://popl27.sigplan.org">POPL 2027</a></td>
+    <td>Işıl Dillig, Nate Foster, Steve Zdancewic</td>
+  </tr>
+    <tr>
+    <td><a href="https://2026.splashcon.org">SPLASH 2026</a></td>
+    <td>Bor-Yuh Evan Chang, Işıl Dillig, Manu Sridharan, Sukyoung Ryu</td>
+  </tr>
+    <tr>
+    <td><a href="https://icfp26.sigplan.org">ICFP 2026</a></td>
+    <td>Steve Zdancewic</td>
+  </tr>
+    <tr>
+    <td><a href="https://pldi26.sigplan.org">PLDI 2026</a></td>
+    <td>Steve Blackburn, Bor-Yuh Evan Chang, Işıl Dillig, Jeff Foster, Nate Foster, Manu Sridharan, Sukyoung Ryu</td>
+  </tr>
+    <tr>
     <td><a href="https://popl26.sigplan.org">POPL 2026</a></td>
     <td>Jeff Foster, Stephanie Weirich</td>
   </tr>
     <tr>
     <td><a href="https://icfp25.sigplan.org">ICFP 2025</a>/
 <a href="https://2025.splashcon.org">SPLASH 2025</a></td>
-    <td>Steve Blackburn, Bor-Yuh Evan Chang, Sophia Drossopoulou, Jeff Foster, Sukyoung Ryu, KC Sivaramakrishnan</td>
+    <td>Steve Blackburn, Bor-Yuh Evan Chang, Sophia Drossopoulou, Jeff Foster, KC Sivaramakrishnan, Sukyoung Ryu</td>
   </tr>
     <tr>
     <td><a href="https://pldi25.sigplan.org">PLDI 2025</a></td>
-    <td>Steve Blackburn, Işıl Dillig, Nate Foster, Sukyoung Ryu, Manu Sridharan</td>
+    <td>Steve Blackburn, Işıl Dillig, Nate Foster, Manu Sridharan, Sukyoung Ryu</td>
   </tr>
     <tr>
     <td><a href="https://popl25.sigplan.org">POPL 2025</a></td>
@@ -189,9 +205,9 @@ CARES committee members may also attend other workshops and conferences sponsore
 
 ### SIGPLAN CARES Reports
 
-### 2025:
+### 2026:
 
-This is the sixth annual report from the SIGPLAN CARES committee---a committee established to listen to and support folks in the programming languages community who experience or witness discrimination, harassment, or other violations of the ACM's code of conduct or ethics.
+This is the seventh annual report from the SIGPLAN CARES committee---a committee established to listen to and support folks in the programming languages community who experience or witness discrimination, harassment, or other violations of the ACM's code of conduct or ethics.
 
 **What CARES does.**   CARES is dedicated to providing completely confidential support to members of the programming language community.  We listen to members who come to us for advice or who just want to talk. If they would like advice on what kinds of actions they can take, we do our best to provide such advice.  
 
@@ -199,20 +215,18 @@ This is the sixth annual report from the SIGPLAN CARES committee---a committee e
 
 As a result, our annual reports are brief.  They do not contain details about the types of contacts that CARES members have made and they do not even contain specific numbers of contacts.  The reports are structured this way to protect the privacy of those that approach us.  
 
-#### What happened in 2025
+#### What happened in 2026
 
-In 2025, individual SIGPLAN CARES committee members were contacted confidentially by between 1 and 5 community members throughout the year.  Such contacts sometimes led to extended conversations.  
+In 2026, individual SIGPLAN CARES committee members were contacted confidentially by between 1 and 5 community members throughout the year.  Such contacts sometimes led to extended conversations.  
 
-Members of the CARES committee represented CARES at four conferences in 2025, namely POPL 2025, PLDI 2025, ICFP 2025, and SPLASH 2025.  Attendance specifics are listed on the CARES website. The presence of CARES was advertised at the opening of the conference through the general chair’s presentation. 
+Members of the CARES committee represented CARES at four conferences in 2026, namely POPL 2026, PLDI 2026, ICFP 2026, and SPLASH 2026.  Attendance specifics are listed on the CARES website. The presence of CARES was advertised at the opening of the conference through the general chair’s presentation. 
 
 We have received open, public feedback from a number of members of the community expressing the fact that they appreciate the creation of the committee---they view it as a sign that the programming languages community takes community climate and our code of conduct seriously.  The fact the committee has received confidential contacts is also evidence that the community would like mechanisms to discuss matters of harassment, discrimination, or ethics in private. 
+
 ### Older Reports
 
-* [2024 Report](report2024)
-* [2023 Report](report2023)
-* [2022 Report](report2022)
-* [2021 Report](report2021)
-* [2020 Report](report2020)
+[2025](report2025) [2024](report2024) [2023](report2023)
+[2022](report2022) [2021](report2021) [2020](report2020)
 
 ### SIGPLAN CARES Committee Members
 
@@ -249,10 +263,10 @@ We have received open, public feedback from a number of members of the community
    <td><img src="../images/cares-photos/igarashi.jpg" alt="Atsushi Igarashi" width="156"><br><a href="https://www.fos.kuis.kyoto-u.ac.jp/~igarashi/index.html.en">Atsushi Igarashi</a> (he/him)</td>
    <td>Member, <a href="mailto:igarashi@kuis.kyoto-u.ac.jp">igarashi@kuis.kyoto-u.ac.jp</a>, Kyoto University, Oct 2022-</td>
   </tr> 
-<tr>
-   <td><img src="http://sigplan.org/images/cares-photos/silva.jpeg" alt="Alexandra Silva"  width="156"><br><a href="https://www.alexandrasilva.org/#/main.html">Alexandra Silva</a> (she/her)</td>
-   <td>Member, <a href="mailto:alexandra.silva@cornell.edu">alexandra.silva@cornell.edu</a>, Cornell University, Jan 2020- (co-chair 2022-2025) </td>
-</tr>
+ <tr>
+   <td><img src="../images/cares-photos/mueller.jpg" alt="Peter Müller" width="156"><br><a href="https://www.pm.inf.ethz.ch/people/personal/pmueller-pers.html"></a>Peter Müller (he/him)</td>
+   <td>Member, <a href="mailto:peter.mueller@inf.ethz.ch">peter.mueller@inf.ethz.ch</a>, ETH Zurich, Jan 2027-</td>
+  </tr> 
  <tr>
    <td><img src="../images/cares-photos/sivaramakrishnan.jpg" alt="KC Sivaramakrishnan" width="156"><br><a href="https://kcsrk.info">KC Sivaramakrishnan</a> (he/him)</td>
    <td>Member, <a href="mailto:kc@kcsrk.info">kc@kcsrk.info</a>, Indian Institute of Technology, Madras, Jul 2025-</td>
