@@ -87,12 +87,12 @@ We'd like to thank these amazing mentors, current and previous:
 - Stavros Aronis
 - Arthur Azevedo de Amorim
 - Tom Ball
-- Hongzheng Chen
 - Sheng Chen
 - Michael Coblenz
 - Jonathan DiLorenzo
 - Alastair Donaldson
 - Jana Dunfield
+- Jens Gutsfeld
 - Jason Hemann
 - Patrik Jansson
 - Konstantinos Kallas
@@ -109,12 +109,9 @@ We'd like to thank these amazing mentors, current and previous:
 - Mae Milano
 - Manasij Mukherjee
 - Michael Norrish
-- Kia Rahmani
 - Norman Ramsey
 - Talia Ringer
-- Mike Samuel
 - Satnam Singh
-- Gus Smith
 - Michel Steuwer
 - Dimitris Vardoulakis
 - Chengpeng Wang
@@ -127,6 +124,7 @@ We'd like to thank these amazing mentors, current and previous:
 
 Retired:
 - Jonathan Aldrich
+- Hongzheng Chen
 - Pedro Da Costa Abreu
 - Sebastian Erdweg
 - Tobias Grosser
@@ -135,8 +133,11 @@ Retired:
 - John Leo
 - Andrey Mokhov
 - Joe Politz
+- Kia Rahmani
 - Sukyoung Ryu
 - Roopsha Samanta
+- Mike Samuel
+- Gus Smith
 - Caleb Stanford
 - Kathrin Stark
 - Simon Thompson
