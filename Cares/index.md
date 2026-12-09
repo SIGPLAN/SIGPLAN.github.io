@@ -264,7 +264,7 @@ We have received open, public feedback from a number of members of the community
    <td>Member, <a href="mailto:igarashi@kuis.kyoto-u.ac.jp">igarashi@kuis.kyoto-u.ac.jp</a>, Kyoto University, Oct 2022-</td>
   </tr> 
  <tr>
-   <td><img src="../images/cares-photos/mueller.jpg" alt="Peter Müller" width="156"><br><a href="https://www.pm.inf.ethz.ch/people/personal/pmueller-pers.html"></a>Peter Müller (he/him)</td>
+   <td><img src="../images/cares-photos/mueller.jpg" alt="Peter Müller" width="156"><br><a href="https://www.pm.inf.ethz.ch/people/personal/pmueller-pers.html">Peter Müller</a> (he/him)</td>
    <td>Member, <a href="mailto:peter.mueller@inf.ethz.ch">peter.mueller@inf.ethz.ch</a>, ETH Zurich, Jan 2027-</td>
   </tr> 
  <tr>
