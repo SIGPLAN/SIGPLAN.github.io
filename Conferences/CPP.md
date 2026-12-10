@@ -9,6 +9,7 @@ Certified Programs and Proofs (CPP) is an international conference on practical 
 * [Cătălin Hriţcu](https://catalin-hritcu.github.io) (SC Chair), MPI-SP, Germany
 * [Sandrine Blazy](https://people.irisa.fr/Sandrine.Blazy/), University of Rennes, France
 * [Adam Chlipala](http://adam.chlipala.net), MIT, USA
+* [Cyril Cohen](https://perso.crans.org/cohen/), Inria, Lyon, France
 * [Georges Gonthier](https://scholar.google.co.uk/citations?user=cbtN84wAAAAJ&hl=en), Inria, France
 * [Gerwin Klein](https://doclsf.de), Proofcraft and UNSW Sydney, Australia
 * [Dale Miller](http://www.lix.polytechnique.fr/Labo/Dale.Miller/), Inria Saclay and LIX/Institut Polytechnique de Paris, France
@@ -19,10 +20,9 @@ Certified Programs and Proofs (CPP) is an international conference on practical 
 * [Nikhil Swamy](https://www.microsoft.com/en-us/research/people/nswamy), Microsoft Research, USA
 * [Nicolas Tabareau](http://tabareau.fr/), Inria, Nantes, France
 * [Amin Timany](https://cs.au.dk/~timany/), Aarhus University, Denmark
+* [Sophie Tourret](https://members.loria.fr/sophie.tourret/), Inria, France and MPI-INF, Germany
 * [Dmitriy Traytel](https://traytel.bitbucket.io), University of Copenhagen, Denmark
 * [Yannick Zakowski](https://perso.ens-lyon.fr/yannick.zakowski), Inria Paris, France
-* [Cyril Cohen](https://perso.crans.org/cohen/), Inria, Lyon, France
-* [Sophie Tourret](https://members.loria.fr/sophie.tourret/), Inria, Strasbourg, France
 
 **Former SC members**
 
@@ -50,7 +50,12 @@ Certified Programs and Proofs (CPP) is an international conference on practical 
 ---
 **[CPP Conferences](https://popl26.sigplan.org/series/CPP)**
 
-* [CPP 2027](https://popl27.sigplan.org/home/CPP-2027), January, 2027 (co-located with POPL’27)
+* CPP 2028
+  + PC Chairs: [Cyril Cohen](https://perso.crans.org/cohen/)
+    and [René Thiemann](https://cl-informatik.uibk.ac.at/component/content/article/personal-website-of-rene-thiemann)
+  + Conference Chairs: [Sophie Tourret](https://members.loria.fr/sophie.tourret/)
+    and [Ekaterina Komendantskaya](https://www.macs.hw.ac.uk/~ek19/)
+* [CPP 2027](https://popl27.sigplan.org/home/CPP-2027), January 11-12, 2027 (co-located with POPL’27)
   + PC Chairs: [Nikhil Swamy](https://www.microsoft.com/en-us/research/people/nswamy)
     and [Cyril Cohen](https://perso.crans.org/cohen/)
   + Conference Chairs: [Yannick Zakowski](https://perso.ens-lyon.fr/yannick.zakowski)
