@@ -1,0 +1,22 @@
+---
+title: "Call for papers: First Workshop on Architecting CPUs for Agentic AI (CPU4Agents)"
+timestamp: "12/8/2026 7:24:30"
+deadline: "2/26/2027"
+---
+Agentic AI is rapidly changing how computing systems are used. Instead of producing a single model response, an AI agent plans, reasons, and acts in long-running loops. An end-to-end agentic task may include orchestrating tool calls; editing, testing, and running code; browsing the web; and coordinating with other agents. While the large language model (LLM) typically runs on GPUs or NPUs, the rest of the agent's work runs on the CPU: the orchestration harness, tool execution, language runtimes, and the operating-system activity of launching processes and switching between them.
+As LLM serving gets faster, the CPU's share of end-to-end task time grows, and early characterizations show that agentic workloads stress the CPU very differently from traditional benchmarks such as SPEC CPU. Long-standing CPU design assumptions about the frontend, branch prediction, decoded instruction delivery, and context management may need revisiting. As agentic AI spreads beyond coding (e.g., browser automation, data analytics, productivity, and scientific discovery), each new domain may stress the CPU in its own way. As a community, we still lack representative benchmarks, traces, deterministic evaluation methodologies, and metrics to study these workloads.
+The workshop brings together researchers and practitioners from architecture, systems, programming languages, and AI infrastructure, in both academia and industry. It aims to:
+* Build a shared understanding of how different classes of agentic workloads behave.
+* Identify promising research directions.
+* Start a community effort toward a common evaluation infrastructure.
+CPU4Agents invites submissions on characterizing, designing, and evaluating CPUs for agentic AI. We welcome early-stage ideas, position papers, characterization studies, negative results, and infrastructure and tool contributions. Topics of interest include, but are not limited to:
+
+* Workload characterization: CPU-side behavior of agent harnesses, tool execution, code-execution sandboxes, retrieval pipelines, and multi-agent orchestration across agentic domains, and how this behavior compares with that of traditional workloads (e.g., SPEC CPU, server and cloud workloads).
+* CPU frontend design: Branch direction and target prediction (including indirect branches with many targets), BTB design, instruction prefetching, instruction decoding, and micro-op caching for large and fragmented code footprints.
+* Memory hierarchy design: Novel caching, prefetching, and main-memory scheduling and management techniques specialized for agentic workloads.
+* Context switching and state management: HW/SW co-designed techniques for fast context switching, preserving and restoring microarchitectural state, and scheduling for many concurrent, short-lived agent processes.
+* Server CPU and SoC design: Core microarchitecture and system-on-chip design choices for hosting many concurrent agents, such as core count versus single-thread performance, SMT, chiplets, and heterogeneous (big/little) cores.
+* Runtime and OS acceleration: Hardware support for interpreters, JIT-compiled and managed runtimes, process creation, system calls, networking, and serialization.
+* Quality of service: HW/SW co-designed techniques (e.g., performance isolation, resource partitioning, and scheduling) that ensure quality of service for agentic AI workloads in hyperscale, multi-tenant hosting environments.
+* Isolation and security: Low-overhead sandboxing and isolation for agents running untrusted or generated code.
+* Evaluation methodology: Representative benchmarks and traces, deterministic record and replay of agent runs, simulation and sampling for agentic workloads, full-system modeling, and metrics such as end-to-end task latency, tail latency, and cost per task.
