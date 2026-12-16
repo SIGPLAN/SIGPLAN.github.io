@@ -55,7 +55,7 @@ The current committee comprises:
 * [Andrew Myers](https://www.cs.cornell.edu/andru/), Cornell U (ex-officio)
 * [David Grove](https://researcher.watson.ibm.com/researcher/view.php?person=us-groved), IBM Research (SPLASH)
 * [Alastair Donaldson](https://www.doc.ic.ac.uk/~afd/), Imperial (PLDI)
-* [Xavier Leroy](https://xavierleroy.org/), Inria (ICFP)
+* [Xavier Leroy](https://xavierleroy.org/), Collège de France (ICFP)
 * [Amal Ahmed](https://www.khoury.northeastern.edu/home/amal/), Northeastern U (POPL)
 
 #### Conflicts of Interest
