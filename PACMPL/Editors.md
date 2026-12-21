@@ -35,16 +35,6 @@ Advisory Board:
     Past Chair of SIGPLAN
  
 Senior Editors:
-  - [Derek Dreyer](https://people.mpi-sws.org/~dreyer/), MPI-SWS, Germany <br>
-    Editor for Volume 8, Issue POPL (January 2024)
-  - [John Regehr](https://www.cs.utah.edu/~regehr/), University of Utah, USA <br>
-    Editor for Volume 8, Issue PLDI (June 2024)
-  - [Brigitte Pientka](https://www.cs.mcgill.ca/~bpientka/), McGill University, Canada <br>
-    Editor for Volume 8, Issue ICFP (August 2024)
-  - [Alex Potanin](https://potanin.github.io), Australian National University <br>
-    Editor for Volume 8, Issues OOPSLA1 and OOPSLA2 (April and October 2024)
-
-Associate Editors:
   - [Armando Solar-Lezama](https://people.csail.mit.edu/asolar/), MIT, USA <br>
     Editor for Volume 9, Issue POPL (January 2025)
   - [Zachary Tatlock](https://ztatlock.net/), University of Washington, USA <br>
@@ -54,7 +44,7 @@ Associate Editors:
   - [Shriram Krishnamurthi](https://cs.brown.edu/~sk/), Brown University, USA and [Sukyoung Ryu](http://plrg.kaist.ac.kr/ryu), KAIST, South Korea <br>
     Editors for Volume 9, Issues OOPSLA1 and OOPSLA2 (April and October 2025)
 
-Assistant Editors:
+Associate Editors:
   - [Suresh Jagannathan](https://www.cs.purdue.edu/homes/suresh/), Purdue University, USA <br>
     Editor for Volume 10, Issue POPL (January 2026)
   - [Manu Sridharan]( http://manu.sridharan.net), University of California at Riverside, USA <br>
@@ -63,6 +53,17 @@ Assistant Editors:
     Editor for Volume 10, Issue ICFP (August 2026)
   - [Anders Møller](https://cs.au.dk/~amoeller/), Aarhus University, Denmark, and [Işıl Dillig](https://www.cs.utexas.edu/~isil/), University of Texas at Austin, USA <br>
     Editors for Volume 10, Issues OOPSLA1 and OOPSLA2 (April and October 2026)
+
+Assistant Editors:
+  - [Sharon Shoham](https://www.cs.tau.ac.il/~sharonshoham/), Tel Aviv University, Israel <br>
+    Editor for Volume 11, Issue POPL (January 2027)
+  - [Zhendong Su](https://people.inf.ethz.ch/suz/), ETH Zurich, Switzerland <br>
+    Editor for Volume 11, Issue PLDI (June 2027)
+  - [Steve Zdancewic](https://www.cis.upenn.edu/~stevez/), University of Pennsylvania, USA <br>
+    Editor for Volume 11, Issue ICFP (August 2027)
+  - [Ilya Sergey](https://ilyasergey.net/), National University of Singapore, Singapore, and [Nadia Polikarpova](https://cseweb.ucsd.edu/~npolikarpova/), University of California at San Diego, USA <br>
+    Editors for Volume 11, Issues OOPSLA1 and OOPSLA2 (April and October 2027)
+
 
 Information Director:
   - [Adrian Sampson](https://www.cs.cornell.edu/~asampson/), Cornell University, USA <br>
