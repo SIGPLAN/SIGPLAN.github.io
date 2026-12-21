@@ -55,14 +55,14 @@ Associate Editors:
     Editors for Volume 10, Issues OOPSLA1 and OOPSLA2 (April and October 2026)
 
 Assistant Editors:
-  - <br>
+  - [Sharon Shoham](https://www.cs.tau.ac.il/~sharonshoham/), Tel Aviv University, Israel <br>
     Editor for Volume 11, Issue POPL (January 2027)
-  - <br>
+  - [Zhendong Su](https://people.inf.ethz.ch/suz/), ETH Zurich, Switzerland <br>
     Editor for Volume 11, Issue PLDI (June 2027)
-  - <br>
+  - [Steve Zdancewic](https://www.cis.upenn.edu/~stevez/), University of Pennsylvania, USA <br>
     Editor for Volume 11, Issue ICFP (August 2027)
-  - <br>
-    Editor for Volume 11, Issues OOPSLA1 and OOPSLA2 (April and October 2027)
+  - [Ilya Sergey](https://ilyasergey.net/), National University of Singapore, Singapore, and [Nadia Polikarpova](https://cseweb.ucsd.edu/~npolikarpova/), University of California at San Diego, USA <br>
+    Editors for Volume 11, Issues OOPSLA1 and OOPSLA2 (April and October 2027)
 
 
 Information Director:
